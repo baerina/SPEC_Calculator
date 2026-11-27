@@ -9,7 +9,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basic Calculator</title>
-    <script src="script.js" defer></script>
+    <script src="app.js" defer></script>
 </head>
 
 <body>
@@ -18,9 +18,9 @@
 
     <label for="num1_Inputfield"><strong>1st number: </strong></label> 
     <input type="number" id="num1">
-    <br>
 
-    <p>Choose operation first before you proceed.</p>
+    <p><small>NOTE! Choose operation first before you proceed.</small></p>
+
     <button id="addition" title="Addition"> + </button>
     <button id="subtraction" title="Subtraction"> - </button>
     <button id="multiplication" title="Multiplication"> * </button>
@@ -31,8 +31,9 @@
     <label for="num2_Inputfield"><strong>2nd number: </strong></label>
     <input type="number" id="num2">
     <br>
+    <br>
 
-
+    <button id="submit">submit</button>
     <h4 id="result"><strong>Result = </strong> </h4>
 </body>
 </html>
